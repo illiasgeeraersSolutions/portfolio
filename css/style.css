@@ -3,3 +3,39 @@
     border-radius: 8px;
     overflow: hidden;
 }
+/* Portfolio dropdownmenu */
+.portfolio-dropdown {
+    position: relative;
+}
+
+.portfolio-dropdown > .dropdown-menu {
+    display: none !important;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 180px;
+    background-color: white;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    z-index: 9999;
+    padding: 5px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.portfolio-dropdown:hover > .dropdown-menu,
+.portfolio-dropdown:focus-within > .dropdown-menu {
+    display: block !important;
+}
+
+.dropdown-menu a {
+    display: block;
+    padding: 12px 16px;
+    color: black;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.dropdown-menu a:hover {
+    background-color: #f3f4f6;
+    color: black;
+}

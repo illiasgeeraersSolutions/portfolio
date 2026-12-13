@@ -1,0 +1,62 @@
+[
+    {
+        "titel": "Serverbeheer",
+        "samenvatting": "Mijn interesse in servers, monitoring, Linux en ICT-infrastructuur.",
+        "afbeelding": "afbeeldingen/afbeelding1.jpg",
+        "alt": "Serverbeheer",
+        "width": 747,
+        "height": 498,
+        "link": "project-serverbeheer.html",
+        "binnenkort": true
+    },
+    {
+        "titel": "Netwerken",
+        "samenvatting": "Mijn interesse in netwerkbeheer en datacenters.",
+        "afbeelding": "afbeeldingen/Afbeelding2.png",
+        "alt": "Datacenter",
+        "width": 349,
+        "height": 211,
+        "link": "project-netwerken.html",
+        "binnenkort": true
+    },
+    {
+        "titel": "Cybersecurity",
+        "samenvatting": "Mijn leertraject richting een toekomst in cybersecurity.",
+        "afbeelding": "afbeeldingen/afbeelding3.jpg",
+        "alt": "Mijn leertraject",
+        "width": 629,
+        "height": 354,
+        "link": "project-cybersecurity.html",
+        "binnenkort": true
+    },
+    {
+        "titel": "Webdesign & HTML",
+        "samenvatting": "Ik leer websites maken met HTML, Tailwind CSS en responsieve layouts.",
+        "afbeelding": "afbeeldingen/afbeelding4.jpg",
+        "alt": "Blauwe technologieachtergrond",
+        "width": 761,
+        "height": 428,
+        "link": "project-webdesign.html",
+        "binnenkort": true
+    },
+    {
+        "titel": "Project 5",
+        "samenvatting": "De nieuwste projecten komen weldra online.",
+        "afbeelding": "afbeeldingen/afbeelding4.jpg",
+        "alt": "Blauwe technologieachtergrond",
+        "width": 761,
+        "height": 428,
+        "link": "project5.html",
+        "binnenkort": true
+    },
+    {
+        "titel": "Project 6",
+        "samenvatting": "De nieuwste projecten komen weldra online.",
+        "afbeelding": "afbeeldingen/afbeelding4.jpg",
+        "alt": "Blauwe technologieachtergrond",
+        "width": 761,
+        "height": 428,
+        "link": "project6.html",
+        "binnenkort": true
+    }
+]

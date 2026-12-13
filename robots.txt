@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://illias-geeraers.netlify.app/sitemap.xml

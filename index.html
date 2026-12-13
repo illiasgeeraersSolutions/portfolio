@@ -3,12 +3,52 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Illias Geeraers - IT-portfolio | Illias solutions</title>
+
+    <title>Illias Geeraers - IT-portfolio | Illias Solutions</title>
+
     <meta name="description" content="Portfolio van Illias Geeraers. Ontdek mijn IT-projecten, vaardigheden en contactgegevens.">
+
+    <meta property="og:image" content="https://illias-geeraers.netlify.app/afbeeldingen/og-image.jpg">
+    <link rel="canonical" href="https://illias-geeraers.netlify.app/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="nl_BE">
+    <meta property="og:site_name" content="Illias Solutions">
+    <meta property="og:title" content="Illias Geeraers - Systeem- en netwerkbeheer">
+    <meta property="og:description" content="Ontdek mijn portfolio, IT-projecten en vaardigheden als student systeem- en netwerkbeheer.">
+    <meta property="og:url" content="https://illias-geeraers.netlify.app/">
+
     <link rel="stylesheet" href="css/tailwind.css">
     <link rel="stylesheet" href="css/style.css">
+
+    <link rel="icon" type="image/svg+xml" href="afbeeldingen/icon.svg">
+    <link rel="icon" sizes="32x32" href="afbeeldingen/favicon-32.png.jpg">
+    <link rel="apple-touch-icon" href="afbeeldingen/apple-touch-icon.png.jpg">
+
+    <script defer src="js/dark-mode.js"></script>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Illias Geeraers",
+        "url": "https://illias-geeraers.netlify.app/",
+        "jobTitle": "Student systeem- en netwerkbeheer",
+        "affiliation": {
+            "@type": "EducationalOrganization",
+            "name": "AP Hogeschool"
+        },
+        "knowsAbout": [
+            "Systeembeheer",
+            "Netwerkbeheer",
+            "Cybersecurity",
+            "Webdesign"
+        ]
+    }
+    </script>
 </head>
-<body class="bg-white text-black">
+
+<body class="bg-white text-black dark:bg-gray-900 dark:text-gray-100">
 
     <a href="#inhoud"
        class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:bg-white focus:px-4 focus:py-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E3A5F]">
@@ -18,13 +58,18 @@
     <div class="max-w-6xl mx-auto px-4">
 
         <header class="flex flex-wrap items-center justify-between gap-3 py-4 border-b border-gray-200">
+
             <a href="index.html"
                class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E3A5F]">
-                <img src="afbeeldingen/afbeelding5.png" alt="Illias Solutions logo"
-                    width="112" height="80" class="w-28 h-20 object-contain">
+
+                <img src="afbeeldingen/afbeelding5.webp.jpg"
+                     alt="Illias Solutions logo"
+                     width="112" height="80"
+                     class="w-28 h-20 object-contain">
             </a>
 
             <input type="checkbox" id="menu-knop" class="peer sr-only">
+
             <label for="menu-knop"
                 class="cursor-pointer rounded-lg border border-gray-300 px-3 py-2 peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-[#1E3A5F] md:hidden">
                 Menu
@@ -32,33 +77,64 @@
 
             <nav aria-label="Hoofdnavigatie"
                 class="hidden w-full peer-checked:block md:block md:w-auto">
+
                 <ul class="flex flex-col gap-2 font-medium md:flex-row">
+
                     <li>
                         <a href="index.html" aria-current="page"
                             class="block px-3 py-2 rounded-lg bg-blue-100 text-[#1E3A5F] font-bold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E3A5F]">
                             Home
                         </a>
                     </li>
-                    <li>
+
+                    <li class="portfolio-dropdown">
+
                         <a href="portfolio.html"
                             class="block px-3 py-2 rounded-lg hover:text-[#1E3A5F] hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E3A5F]">
                             Portfolio
                         </a>
+
+                        <ul class="dropdown-menu">
+
+                            <li>
+                                <a href="project.html">
+                                    Project
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="contact.html">
+                                    Contact
+                                </a>
+                            </li>
+
+                        </ul>
+
                     </li>
+
                     <li>
                         <a href="project.html"
                             class="block px-3 py-2 rounded-lg hover:text-[#1E3A5F] hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E3A5F]">
                             Project
                         </a>
                     </li>
+
                     <li>
                         <a href="contact.html"
                             class="block px-3 py-2 rounded-lg hover:text-[#1E3A5F] hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E3A5F]">
                             Contact
                         </a>
                     </li>
+
                 </ul>
+
             </nav>
+
+            <button type="button" id="modus-knop"
+                class="rounded-lg bg-gray-200 px-3 py-1 text-sm text-gray-900 hover:bg-gray-300 dark:bg-gray-700 dark:text-gray-100 dark:hover:bg-gray-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">
+                Donkere modus
+            </button>
+
         </header>
 
         <div class="grid grid-cols-1 gap-8 py-8 md:grid-cols-3">
@@ -66,116 +142,408 @@
             <main id="inhoud" class="md:col-span-2">
 
                 <section class="mb-8">
-                    <img src="afbeeldingen/afbeelding7.jpg"
-                        alt="Serverbeheer bij Illias Solutions"
-                        width="400" height="300"
-                        class="w-64 object-cover rounded-lg">
-                    <h1 class="text-3xl font-bold mt-5 mb-3 md:text-4xl">Welkom bij Illias Solutions</h1>
-                    <p class="text-lg leading-relaxed">
-                        Hallo! Ik ben Illias Geeraers, 22 jaar en studeer
-                        Systeem- en Netwerkbeheer aan de AP Hogeschool.
-                        Tijdens mijn opleiding leer ik over netwerken,
-                        systemen, servers, Linux en ICT-infrastructuur.
-                    </p>
-                </section>
 
-                <section class="mb-8">
-                    <h2 class="text-2xl font-bold mb-3">Over mij</h2>
+                    <h1 class="text-3xl font-bold mt-5 mb-3 md:text-4xl">
+                        Welkom bij Illias Solutions
+                    </h1>
+
+                    <p class="text-lg leading-relaxed mb-3">
+                        Hallo! Ik ben Illias Geeraers, 22 jaar en ik studeer
+                        Systeem- en Netwerkbeheer aan AP Hogeschool in Antwerpen.
+                        Ik heb een grote interesse in computers, technologie
+                        en alles wat met IT te maken heeft. Ik vind het
+                        interessant om te ontdekken hoe computers en netwerken
+                        werken en hoe verschillende systemen met elkaar
+                        verbonden zijn.
+                    </p>
+
                     <p class="leading-relaxed mb-3">
-                        Mijn doel is om mijn tweejarige graduaat succesvol
-                        af te ronden en daarna door te stromen naar een
-                        bachelor Cybersecurity.
+                        Met Illias Solutions wil ik mijn interesses,
+                        vaardigheden en persoonlijke ontwikkeling binnen de
+                        IT-sector voorstellen. Op deze website kan je meer
+                        ontdekken over wie ik ben, wat ik studeer en welke
+                        richting ik in de toekomst wil uitgaan. Mijn portfolio
+                        zal verder groeien naarmate ik meer kennis en
+                        ervaring opdoe.
                     </p>
-                    <p class="leading-relaxed">
-                        Daarnaast heb ik een sterke interesse in laptops
-                        en pc's. Ik werk graag met hardware, het installeren
-                        en configureren van systemen en het oplossen van
-                        technische problemen.
-                    </p>
+
                 </section>
 
                 <section class="mb-8">
-                    <h2 class="text-2xl font-bold mb-4">Mijn interesses</h2>
+
+                    <h2 class="text-2xl font-bold mb-3">Over mij</h2>
+
+                    <p class="leading-relaxed mb-3">
+                        Mijn doel is om mijn tweejarige graduaat Systeem-
+                        en Netwerkbeheer succesvol af te ronden en daarna
+                        verder te studeren in Cybersecurity. Ik wil graag
+                        meer leren over de beveiliging van computers,
+                        netwerken en belangrijke gegevens. Technologie
+                        verandert voortdurend en daarom vind ik het
+                        belangrijk om mezelf te blijven ontwikkelen en
+                        nieuwe kennis op te doen.
+                    </p>
+
+                    <p class="leading-relaxed mb-3">
+                        Daarnaast heb ik een sterke interesse in laptops,
+                        computers en hardware. Ik werk graag met computers
+                        en vind het leuk om technische problemen op te
+                        lossen. Wanneer iets niet werkt, probeer ik te
+                        begrijpen wat de oorzaak is en hoe ik het probleem
+                        kan oplossen. Het geeft mij voldoening wanneer ik
+                        uiteindelijk zelf een oplossing heb gevonden.
+                    </p>
+
+                    <p class="leading-relaxed mb-3">
+                        In de toekomst zou ik graag een professionele
+                        carrière opbouwen binnen de IT-sector. Ik wil
+                        terechtkomen in een omgeving waar ik mijn kennis
+                        kan gebruiken, verantwoordelijkheid kan opnemen
+                        en tegelijkertijd nieuwe dingen kan blijven leren.
+                        Vooral systeembeheer, netwerkbeheer en cybersecurity
+                        zijn richtingen die mij aanspreken.
+                    </p>
+
+                    <p class="leading-relaxed">
+                        Ik besef dat ik nog veel moet leren voordat ik mijn
+                        doelen kan bereiken. Toch ben ik gemotiveerd om
+                        verder te groeien en mezelf te verbeteren. Ik wil
+                        stap voor stap meer ervaring opbouwen en uiteindelijk
+                        iemand worden die zelfstandig technische problemen
+                        kan oplossen en anderen kan helpen met hun
+                        IT-problemen.
+                    </p>
+
+                </section>
+
+                <section class="mb-8">
+
+                    <h2 class="text-2xl font-bold mb-4">
+                        Mijn interesses
+                    </h2>
 
                     <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
+
                         <article class="border-2 border-[#1E3A5F] overflow-hidden">
-                            <img src="afbeeldingen/afbeelding2.png"
+
+                            <img src="afbeeldingen/afbeelding2.webp.jpg"
                                 alt="Servers in een datacenter"
                                 width="1200" height="800"
                                 class="w-full h-44 object-cover">
+
                             <div class="p-4">
-                                <h3 class="font-bold mb-2">Servers & Netwerken</h3>
-                                <p class="text-sm">Ik leer hoe netwerken en servers worden beheerd en beveiligd.</p>
+
+                                <h3 class="font-bold mb-2">
+                                    Servers &amp; Netwerken
+                                </h3>
+
+                                <p class="text-sm">
+                                    Ik leer hoe netwerken en servers worden
+                                    beheerd en beveiligd. Ik vind het
+                                    interessant hoe verschillende computers
+                                    en systemen met elkaar communiceren.
+                                    In de toekomst wil ik mijn kennis
+                                    hierover verder uitbreiden.
+                                </p>
+
                             </div>
+
                         </article>
 
                         <article class="border-2 border-[#1E3A5F] rounded-lg overflow-hidden">
+
                             <img src="afbeeldingen/afbeelding3.jpg"
                                 alt="Mijn toekomst"
                                 width="1200" height="800"
                                 class="w-full h-44 object-cover">
 
                             <div class="p-4">
-                                <h3 class="font-bold mb-2">Mijn toekomst</h3>
+
+                                <h3 class="font-bold mb-2">
+                                    Mijn toekomst
+                                </h3>
+
                                 <p class="text-sm">
-                                    Ik wil mij verder ontwikkelen binnen de IT
-                                    en cybersecurity.
+                                    Ik wil mij verder ontwikkelen binnen
+                                    de IT en cybersecurity. Mijn ambitie
+                                    is om mijn studies succesvol af te
+                                    ronden en een mooie carrière op te
+                                    bouwen in een sector die mij echt
+                                    interesseert.
                                 </p>
+
                             </div>
+
                         </article>
+
                     </div>
+
                 </section>
 
                 <section class="bg-[#1E3A5F] text-white p-6 rounded-lg">
-                    <h2 class="text-2xl font-bold mb-3">Programmeren & Webdesign</h2>
-                    <p class="leading-relaxed">
+
+                    <h2 class="text-2xl font-bold mb-3">
+                        Programmeren &amp; Webdesign
+                    </h2>
+
+                    <p class="leading-relaxed mb-3">
                         Ik vind het leuk om zelf websites te bouwen en te
                         ontdekken hoe alles achter de schermen werkt.
                         Met HTML en andere webtechnologieën leer ik mijn
-                        ideeën om te zetten in gebruiksvriendelijke websites.
+                        ideeën om te zetten in gebruiksvriendelijke
+                        websites.
                     </p>
+
+                    <p class="leading-relaxed">
+                        Ik vind het belangrijk dat een website niet alleen
+                        mooi is, maar ook duidelijk en gemakkelijk te
+                        gebruiken is. Met mijn eigen portfolio wil ik
+                        laten zien wie ik ben en hoe ik mij verder
+                        ontwikkel binnen de wereld van IT.
+                    </p>
+
                     <a href="portfolio.html"
                         class="inline-block mt-5 bg-white text-[#1E3A5F] px-5 py-3 rounded font-bold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E3A5F]">
                         Bekijk mijn portfolio
                     </a>
+
                 </section>
 
             </main>
 
             <aside class="space-y-5">
+
                 <section class="bg-[#1E3A5F] text-white p-5 rounded-lg">
+
                     <h2 class="text-xl font-bold mb-3">Over Illias</h2>
-                    <p class="mb-2">Student Systeem- en Netwerkbeheer</p>
-                    <p class="text-sm">AP Hogeschool</p>
+
+                    <div class="flex items-center gap-4">
+
+                        <img src="afbeeldingen/afbeelding7.jpg"
+                             alt="Profielfoto van Illias Geeraers"
+                             width="96" height="96"
+                             class="w-24 h-24 rounded-full object-cover border-2 border-white shrink-0"
+                             style="width: 96px; height: 96px; border-radius: 50%; object-fit: cover;">
+
+                        <div>
+
+                            <p class="font-bold mb-2">
+                                Illias Geeraers
+                            </p>
+
+                            <p class="text-sm mb-2">
+                                Student Systeem- en Netwerkbeheer
+                            </p>
+
+                            <p class="text-sm">
+                                AP Hogeschool
+                            </p>
+
+                        </div>
+
+                    </div>
+
                 </section>
 
                 <section class="bg-[#1E3A5F] text-white p-5 rounded-lg">
-                    <h2 class="text-xl font-bold mb-3">Mijn vaardigheden</h2>
+
+                    <h2 class="text-xl font-bold mb-3">
+                        Mijn toekomstige vaardigheden
+                    </h2>
+
                     <ul class="space-y-2 text-sm">
-                        <li>HTML & Webtechnologie</li>
+
+                        <li>HTML &amp; Webtechnologie</li>
                         <li>Linux</li>
                         <li>Netwerken</li>
                         <li>Servers</li>
                         <li>Hardware</li>
+
                     </ul>
+
                 </section>
 
                 <section class="bg-[#1E3A5F] text-white p-5 rounded-lg">
+
                     <h2 class="text-xl font-bold mb-3">Contact</h2>
+
                     <a href="mailto:illias.geeraers@student.ap.be"
                         class="underline break-words text-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
                         illias.geeraers@student.ap.be
                     </a>
+
                 </section>
+
+                <!-- Labo 8.A - Open-Meteo API -->
+
+                <section class="bg-[#1E3A5F] text-white p-5 rounded-lg">
+
+                    <h2 class="text-xl font-bold mb-3">
+                        Het weer in Antwerpen
+                    </h2>
+
+                    <p class="text-sm">
+                        📍 Antwerpen, België
+                    </p>
+
+                    <p id="temperatuur"
+                       class="mt-4 text-4xl font-bold">
+                        Even geduld...
+                    </p>
+
+                    <p id="wind" class="mt-2 text-sm"></p>
+
+                    <p id="melding"
+                       class="mt-2 text-sm"
+                       role="status"></p>
+
+                    <hr class="my-4 opacity-30">
+
+                    <h3 class="font-bold mb-2">
+                        🕒 Lokale tijd
+                    </h3>
+
+                    <p id="klok"
+                       class="text-3xl font-bold"
+                       style="font-variant-numeric: tabular-nums;">
+                        --:--:--
+                    </p>
+
+                    <p id="datum" class="mt-2 text-sm"></p>
+
+                    <p class="mt-4 text-xs">
+
+                        Weergegevens:
+
+                        <a href="https://open-meteo.com/"
+                           class="underline">
+                            Open-Meteo
+                        </a>
+
+                        (<a href="https://creativecommons.org/licenses/by/4.0/"
+                            class="underline">CC BY 4.0</a>)
+
+                    </p>
+
+                </section>
+
             </aside>
 
         </div>
 
         <footer class="flex flex-col gap-2 border-t border-gray-200 py-5 text-sm sm:flex-row sm:items-center sm:justify-between">
-            <p>&copy; 2026 Illias Solutions</p>
+
+            <p>&copy; <span id="jaar">2026</span> Illias Solutions</p>
+
             <p>Illias Geeraers — Systeem- en Netwerkbeheer</p>
+
         </footer>
 
     </div>
+
+    <script>
+
+        // Labo 8.A - Het weer in Antwerpen
+
+        const url = "https://api.open-meteo.com/v1/forecast?latitude=51.22&longitude=4.40&current=temperature_2m,wind_speed_10m&timezone=Europe%2FBrussels";
+
+        function updateWeer() {
+
+            fetch(url)
+                .then(response => {
+
+                    if (response.ok) {
+
+                        return response.json();
+
+                    } else {
+
+                        return Promise.reject(response.status);
+
+                    }
+
+                })
+
+                .then(data => {
+
+                    const nu = data.current;
+                    const eenheid = data.current_units;
+
+                    document.getElementById("temperatuur").textContent =
+                        nu.temperature_2m + " " + eenheid.temperature_2m;
+
+                    document.getElementById("wind").textContent =
+                        "Wind: " + nu.wind_speed_10m + " " + eenheid.wind_speed_10m;
+
+                    document.getElementById("melding").textContent = "";
+
+                })
+
+                .catch(fout => {
+
+                    document.getElementById("temperatuur").textContent = "";
+
+                    document.getElementById("wind").textContent = "";
+
+                    document.getElementById("melding").textContent =
+                        "Het weer kon niet worden opgehaald. Probeer het later opnieuw.";
+
+                    console.error("Fout bij het ophalen: " + fout);
+
+                });
+
+        }
+
+        // Weer ophalen bij het openen van de pagina
+
+        updateWeer();
+
+        // Weer iedere 15 minuten vernieuwen
+
+        setInterval(updateWeer, 900000);
+
+
+        // Digitale klok en datum
+
+        function updateKlok() {
+
+            const nu = new Date();
+
+            document.getElementById("klok").textContent =
+                nu.toLocaleTimeString("nl-BE", {
+                    timeZone: "Europe/Brussels",
+                    hour: "2-digit",
+                    minute: "2-digit",
+                    second: "2-digit",
+                    hour12: false
+                });
+
+            document.getElementById("datum").textContent =
+                nu.toLocaleDateString("nl-BE", {
+                    timeZone: "Europe/Brussels",
+                    weekday: "long",
+                    day: "numeric",
+                    month: "long",
+                    year: "numeric"
+                });
+
+        }
+
+        // Klok onmiddellijk tonen
+
+        updateKlok();
+
+        // Klok iedere seconde vernieuwen
+
+        setInterval(updateKlok, 1000);
+
+
+        // Automatisch jaartal in de footer
+
+        document.getElementById("jaar").textContent =
+            new Date().getFullYear();
+
+    </script>
+
 </body>
 </html>
